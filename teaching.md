@@ -23,7 +23,7 @@ Economic Statistics
 ## As a Teaching Assistant
 
 Microeconomics (Master's level, in-person)<br>&emsp;for Prof. Gerald Oettinger
-> Fall 2026
+> Fall 2026: [Teaching Evaluation](Teaching_Evaluation/Fall_2026_ECO_394K.pdf)
 
 Business Strategy (In-person) <br>&emsp;for Prof. David Sibley
 > Spring 2026: [Teaching Evaluation](Teaching_Evaluation/Spring_2026_ECO_352K.pdf)
@@ -60,6 +60,6 @@ Competitive Strategy and Industrial Organization (Online, at Duke University)<br
 ## Others 
 
 Supplemental Instruction Supervisor for Economics<br>&emsp;at Sanger Learning Center of the University of Texas at Austin
-> Spring 2025
+> Spring 2025 & Spring 2027
 
 <i>Supervised a team of peer educators running weekly sessions for core economics courses by leading workshops on active learning and inclusive pedagogy, reviewing session plans, conducting observations, providing targeted feedback in one-on-one meetings, and ensuring timely completion of administrative tasks.</i>
